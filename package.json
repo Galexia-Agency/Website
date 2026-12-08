@@ -53,7 +53,7 @@
     "stylelint": "^15.11.0",
     "stylelint-config-galexia": "git+https://github.com/Galexia-Agency/stylelint-config.git#861ee9c7f547f05547658dd78de8519e80c9a23f",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.3.14",
+    "vue-tsc": "^3.4.0",
     "wrangler": "4.169.1"
   },
   "browserslist": [
