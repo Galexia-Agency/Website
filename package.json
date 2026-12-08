@@ -39,7 +39,7 @@
     "vue-router": "^5.5.3"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261128.1",
+    "@cloudflare/workers-types": "^5.20261203.1",
     "@eslint/js": "^10.0.1",
     "@stylistic/eslint-plugin": "^6.0.1",
     "@types/node": "^24.19.4",
